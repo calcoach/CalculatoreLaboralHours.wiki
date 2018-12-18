@@ -1,4 +1,4 @@
 Welcome to the CalculatoreLaboralHours wiki!
-# Calculatore Laboral Hours
+# About
 
 This is a project for calculate the amount of moning having 
